@@ -72,6 +72,14 @@ header .btn{padding:9px 17px;font-size:.95rem}header .btn:hover{color:var(--ink)
 .bar{position:absolute;left:var(--pad);bottom:clamp(24px,5vh,52px);display:flex;gap:8px;z-index:2}
 .bar b{width:38px;height:5px;border-radius:9px;background:#3A3D4B;transition:background .4s}.bar b.on{background:var(--gold)}
 
+/* the videos people earn */
+.earn{background:#0C0D12;color:#fff;padding:clamp(72px,12vh,140px) var(--pad)}
+.earn h2{max-width:12ch}.earn .lead{margin:24px 0 clamp(36px,6vh,64px);max-width:44ch;color:#D3D5DE}
+.earn ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,32px)}
+.earn img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px}
+.earn b{display:block;color:var(--gold);margin-top:18px;font-size:1.05rem}
+.earn h3{margin-top:4px;font-size:clamp(1.45rem,2.1vw,2rem)}
+
 /* topics */
 .topics{padding:clamp(80px,14vh,160px) 0 clamp(72px,12vh,130px)}
 .topics .h{padding:0 var(--pad);display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:end;margin-bottom:clamp(32px,6vh,60px)}
@@ -99,9 +107,9 @@ header .btn{padding:9px 17px;font-size:.95rem}header .btn:hover{color:var(--ink)
 .more{text-align:center;padding:clamp(80px,14vh,160px) var(--pad) 0;overflow:hidden;background:var(--wash)}
 .more .lead{color:var(--soft);margin:20px auto clamp(44px,8vh,80px);max-width:36ch}
 .duo{position:relative;max-width:1180px;margin:0 auto}
-.pad{border-radius:clamp(16px,2.6vw,34px);background:#05060A;padding:clamp(7px,1.1vw,14px);width:88%;box-shadow:0 0 0 1.5px #59607a;margin-bottom:-9%}
+.pad{border-radius:clamp(16px,2.6vw,34px);background:#05060A;padding:clamp(7px,1.1vw,14px);width:88%;box-shadow:0 0 0 1.5px #59607a;margin-bottom:-3%}
 .pad img{border-radius:clamp(10px,1.8vw,22px);width:100%}
-.duo .ph{--w:min(230px,29vw);position:absolute;right:0;bottom:-6%}
+.duo .ph{--w:min(230px,29vw);position:absolute;right:0;bottom:-3%}
 
 .safe{background:var(--ink);color:#fff;padding:clamp(90px,17vh,190px) var(--pad)}
 .safe h2{max-width:13ch}.safe .lead{margin-top:28px;max-width:38ch;color:#C4CAE0}
@@ -120,6 +128,7 @@ footer span{margin-right:auto}
  .man{width:100%;-webkit-mask-image:linear-gradient(#000 52%,transparent 86%);mask-image:linear-gradient(#000 52%,transparent 86%);height:86%}
  .man>*{object-position:50% 0}
  .steps{right:var(--pad);width:auto;align-items:end;bottom:84px}.steps p{margin-top:12px;max-width:34ch}
+ .earn ul{grid-template-columns:1fr;gap:36px}
  .topics .h,.study .in{grid-template-columns:1fr}
  .names{padding-bottom:0}.study .ph{margin-top:16px}
  .blocks>div{grid-column:1/-1;height:560px}
